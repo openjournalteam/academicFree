@@ -7,12 +7,14 @@ on:
 
 jobs:
   curl_to_wordpress:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
 
     steps:
     - name: Checkout Repository
       uses: actions/checkout@v2
     
+    - name: Install xmllint
+      run: sudo apt-get install -y libxml2-utils
 
     - name: Extract version from the version.xml
       id: extract_version

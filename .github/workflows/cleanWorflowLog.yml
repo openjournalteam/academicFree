@@ -10,7 +10,7 @@ on:
 
 jobs:
   clean-logs:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     steps:
       - uses: igorjs/gh-actions-clean-workflow@v3
         with:
